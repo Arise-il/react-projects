@@ -1,10 +1,15 @@
 # Chatbot
 
-Two versions of the same chat exercise show how a single HTML page evolves into a React app with separate components.
+A React chat app built with Vite. Press **Enter** to send a message, refresh to see saved conversations, or select **Clear** to reset the chat.
 
-| Version | How to start |
-| --- | --- |
-| [Standalone HTML](chatbot-html/README.md) | Open `chatbot-html/chatbot.html` in a browser with internet access. |
-| [React and Vite](ChatBot-project/README.md) | Run `npm ci` and `npm run dev` inside `ChatBot-project`. |
+## Run locally
 
-Send a message with Enter in either version. In the Vite app, try `give me a unique id` to see a custom response.
+From the `chatbot` directory, run
+
+```sh
+cd ChatBot-project
+npm ci
+npm run dev
+```
+
+Open the local URL printed by Vite. See the [project guide](ChatBot-project/README.md) for custom replies and chat history details.

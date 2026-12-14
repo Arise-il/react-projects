@@ -7,7 +7,7 @@ A collection of projects I built while learning React. Each project explores a d
 | Project | What to try | React concepts |
 | --- | --- | --- |
 | [Login form](login-form/README.md) | Toggle password visibility without losing the typed value. | Component state and event handlers |
-| [Chatbot](chatbot/README.md) | Compare the single-page version with the Vite app, then refresh the Vite app to see saved messages. | Components, effects and browser storage |
+| [Chatbot](chatbot/README.md) | Send a message and refresh the page to see your saved conversation. | Components, effects and browser storage |
 | [E-commerce](ecommerce/README.md) | Browse products, review a cart and track an order. | Routing, shared state and API requests |
 
 ## Run a project
@@ -21,7 +21,7 @@ cd react-projects
 
 Choose a project below. Start each command block in a terminal opened at the repository root (`react-projects/`).
 
-All projects except the standalone chatbot use Node.js 22.12+ and npm. Run `npm ci` once in each app directory to install dependencies. On later runs, you can skip that step. Press **Ctrl+C** in a terminal to stop its server.
+All projects use Node.js 22.12+ and npm. Run `npm ci` once in each app directory to install dependencies. On later runs, you can skip that step. Press **Ctrl+C** in a terminal to stop its server.
 
 ### Login form
 
@@ -32,12 +32,6 @@ npm run dev
 ```
 
 Open the local URL printed by Vite. Enter a sample password and click the button beside it to toggle visibility. Login and Sign up are placeholders.
-
-### Chatbot — standalone HTML
-
-Open [chatbot/chatbot-html/chatbot.html](chatbot/chatbot-html/chatbot.html) from your local copy in a browser. You need an internet connection to load the libraries. No installation or local server is required.
-
-Type a message and press **Enter** to send it.
 
 ### Chatbot — React and Vite
 
