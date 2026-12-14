@@ -2,6 +2,8 @@
 
 Start the API using the [full project setup](../README.md) before opening the storefront.
 
+<img src="docs/storefront.png" width="1200" alt="Storefront with a search bar, shopping cart, and ten products with prices, ratings, and Add to Cart buttons">
+
 Use Node.js 22.12+ and npm. From this directory, run
 
 ```sh
