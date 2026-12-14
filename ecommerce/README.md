@@ -1,34 +1,25 @@
-# E-commerce
+# React storefront
 
-This project pairs a React storefront with an Express API. Use the catalog, checkout, orders and tracking pages to follow a purchase from product selection to delivery.
+Start the API using the [full project setup](../README.md) before opening the storefront.
 
-## Run locally
+<img src="docs/storefront.png" width="1200" alt="Storefront with a search bar, shopping cart, and ten products with prices, ratings, and Add to Cart buttons">
 
-Use Node.js 22.12+ and npm. Open two terminals in this directory.
-
-**1. Start the API** and leave it running.
+Use Node.js 22.12+ and npm. From this directory, run
 
 ```sh
-cd ecommerce-backend
 npm ci
 npm run dev
 ```
 
-Check that [the products endpoint](http://localhost:3000/api/products) returns JSON.
+Open the local URL printed by Vite. The [Vite configuration](vite.config.js) forwards requests for `/api` and `/images` to `http://localhost:3000`.
 
-**2. Start the storefront** in the second terminal.
+## Pages
 
-```sh
-cd ecommerce-project
-npm ci
-npm run dev
-```
+| Route | Purpose |
+| --- | --- |
+| `/` | Browse products |
+| `/Checkout` | Review the cart and delivery options |
+| `/Orders` | View past orders |
+| `/Tracking/:orderId/:productId` | Track a product from a specific order |
 
-Open the URL printed by Vite. If products or images are missing, check that the API is listening on port 3000.
-
-## Project guides
-
-- [Storefront and routes](ecommerce-project/README.md)
-- [Backend setup and original tutorial](ecommerce-backend/README.md)
-- [API documentation](ecommerce-backend/documentation.md)
-- [Backend troubleshooting](ecommerce-backend/troubleshooting.md)
+[App.jsx](src/App.jsx) defines the routes and shares cart data between pages.
