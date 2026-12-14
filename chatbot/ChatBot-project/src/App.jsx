@@ -5,7 +5,16 @@ import { Chatbot } from "supersimpledev";
 import "./App.css";
 
 function App() {
-  const [chatMessages, setChatMessages] = useState(JSON.parse(localStorage.getItem('message') || []));
+  const [chatMessages, setChatMessages] = useState(() => {
+    try {
+      const history = JSON.parse(localStorage.getItem('message') ?? '[]');
+      return Array.isArray(history)
+        ? history.filter(item => typeof item?.message === 'string')
+        : [];
+    } catch {
+      return [];
+    }
+  });
 
   useEffect(() => {
     Chatbot.addResponses({
@@ -16,8 +25,14 @@ function App() {
     });
   }, []);
   useEffect(() => {
-    localStorage.setItem('message', JSON.stringify(chatMessages))
-  })
+    try {
+      // The temporary loading spinner is a React element, not a saved message.
+      const history = chatMessages.filter(item => typeof item.message === 'string');
+      localStorage.setItem('message', JSON.stringify(history));
+    } catch {
+      // Chat still works in memory when browser storage is unavailable.
+    }
+  }, [chatMessages]);
   return (
     <div className="app-container">
       {chatMessages.length === 0 ? (

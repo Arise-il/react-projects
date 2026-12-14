@@ -41,7 +41,7 @@ npm ci
 npm run dev
 ```
 
-Open the local URL printed by Vite and send `give me a unique id` to test a custom reply. If the page is blank on the first visit, see the [chat history workaround](chatbot/ChatBot-project/README.md#first-visit).
+Open the local URL printed by Vite and send `give me a unique id` to test a custom reply.
 
 ### E-commerce
 

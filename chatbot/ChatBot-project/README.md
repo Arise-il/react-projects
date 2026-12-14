@@ -13,12 +13,6 @@ npm run dev
 
 Open the local URL printed by Vite.
 
-## First visit
+## Chat history
 
-If the page is blank and the console reports a JSON parsing error, the app may be trying to read an empty history. Run this in the browser console on the local app page to initialize only a missing history, then refresh.
-
-```js
-if (localStorage.getItem('message') === null) {
-  localStorage.setItem('message', '[]')
-}
-```
+The first visit starts with an empty chat. Send a message and refresh the page to see your saved conversation. Select **Clear** to remove it. If browser storage is disabled, messages last only until you reload.
