@@ -2,6 +2,8 @@
 
 A React exercise in using state to control password visibility. The [LoginForm component](src/composents/LoginForm.jsx) switches the input between text and password modes when you click the button beside it.
 
+<img src="docs/login-form.png" width="390" alt="Login form with a sample email, masked password, and Login and Sign up buttons">
+
 ## Run locally
 
 Use Node.js 22.12+ and npm. From this directory, run
