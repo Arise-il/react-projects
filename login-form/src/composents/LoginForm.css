@@ -1,0 +1,19 @@
+.input-text {
+  margin-bottom: 10px;
+  width: 200px;
+  padding: 10px;
+  border-radius: 5px;
+  border-width: 1px;
+  border-style: solid;
+}
+.show {
+  margin-left: 5px;
+}
+.btn {
+  padding: 10px 15px;
+  border: none;
+  background-color: rgb(0, 123, 255);
+  margin-right: 15px;
+  border-radius: 5px;
+  color: white;
+}
